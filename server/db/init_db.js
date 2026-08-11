@@ -1,8 +1,14 @@
 import sqlite3 from "sqlite3";
 import bcrypt from "bcrypt";
 
+import { fileURLToPath } from "url";
+import { dirname } from "path";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
 const sql3 = sqlite3.verbose();
-const db = new sql3.Database("./db/db.sqlite");
+const db = new sql3.Database(`${__dirname}/db.sqlite`);
 
 async function initializeDatabase() {
   console.log("Creating tables and seeding data...");
