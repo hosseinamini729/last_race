@@ -1,6 +1,4 @@
-# Exam 1: "Last Race"
-
-## Student: s360006 HOSSEIN AMINI
+# Web Application I (Course Project): "Last Race"
 
 ## React Client Application Routes
 
@@ -57,13 +55,6 @@
 - `NetworkMap` (in `components/NetworkMap.jsx`): A modular component utilizing `vis-network` to render an interactive, physics-based graph of the subway system during the Setup phase.
 - `PageTransition` (in `components/PageTransition.jsx`): A wrapper component utilizing `framer-motion` to provide smooth fade-in animations and transitions across page navigations, enhancing the overall UX.
 - `PageTitle Hook` (in `hooks/usePageTitle.js`): A custom React Hook responsible for dynamically updating the browser's document title for better UX without relying on outdated external packages.
-
-## Screenshot
-
-![Game](./img/game.png)
-![Home](./img/home.png)
-![Leaderboard](./img/leaderboard.png)
-![Login](./img/login.png)
 
 ## Users Credentials
 
